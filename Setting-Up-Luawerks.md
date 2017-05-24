@@ -11,3 +11,5 @@ Setting up your game with Luawerks is simple and easy! The workshop system shoul
 `./Models/error.mdl` : Error model fall back.
 
 `./Sound/null.wav ` : A flat wave sound for the sound fall back.
+
+If any of these files are missing, Luawerks may not behave correctly. If you wish to relocate these the fall backs, edit `Scripts/Luawerks/Constants/AssetPaths.lua.`
