@@ -5,3 +5,9 @@ Setting up your game with Luawerks is simple and easy! The workshop system shoul
 `./Scripts/Main.lua` : A replacement of the stock Main.lua that starts Luawerks.
 
 `./Scripts/PrecacheList.txt` : A list of assets you wish to preload on startup.
+
+`./Materials/error.* ` : Error material fall backs.
+
+`./Models/error.mdl` : Error model fall back.
+
+`./Sound/null.wav ` : A flat wave sound for the sound fall back.
