@@ -18,4 +18,12 @@ If any of these files are missing, Luawerks may not behave correctly. If you wis
 ## Map Names
 Due to the how the command system works, maps **can not** have spaces in them or else they will not be able to load with the console input. Take this time to go over your Maps directory and use underscores or dashes to replace the spaces in the name.
 
+## Camera
+To ensure that all stock commands will work, for your player camera, replace your Camera:Create() call with CreateCamera().
+
+**Change:**
+`self.camera = Camera:Create()`
+
+**To:**
+`self.camera = CreateCamera()`
  
