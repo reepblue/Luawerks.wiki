@@ -21,9 +21,7 @@ Due to the how the command system works, maps **can not** have spaces in them or
 ## Camera
 To ensure that all stock commands will work, for your player camera, replace your Camera:Create() call with CreateCamera().
 
-**Change:**
-`self.camera = Camera:Create()`
+**Change:** `self.camera = Camera:Create()`
 
-**To:**
-`self.camera = CreateCamera()`
+**To:** `self.camera = CreateCamera()`
  
