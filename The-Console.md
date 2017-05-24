@@ -30,7 +30,11 @@ Luawerks comes with commands out of the box for adjusting settings. These can be
 
 `lightquality (number)` Changes the light quality.
 
+`map (string)` Loads a map.
+
 `multisample (number)` Changes MSAA.
+
+`pause (void)` Pauses the app. Pretty much calls Time:Pause()
 
 `print (string)` Prints a string to the console.
 
