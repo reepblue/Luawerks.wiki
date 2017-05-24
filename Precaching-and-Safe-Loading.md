@@ -1,3 +1,6 @@
+Luawerks as built in systems for additionally handling assets. They are not required, but you may want to consider using them if you're starting fresh!
+
+
 # Precaching
 Precaching can be used to load an asset into memory for later use. This is best used with models as loading them during game time can cause a lag spike. 
 
@@ -9,11 +12,11 @@ It's worth noting that for 95% of things, you're best off instancing and object 
 With the stand alone engine, if you were to load a texture, sound or any other asset, and it's missing or the path is incorrect, your game will do a hard crash. With Luawerks, we can safely load assets. If it's missing, or you mistyped a path, the app will ignore it, and use the fallback asset instead.
 
 The functions are:
-LoadTexture(path)  
-LoadMaterial(path)  
-LoadSound(path)  
-LoadPrefab(path)  
+`LoadTexture(path)  `
+`LoadMaterial(path)  `
+`LoadSound(path) ` 
+`LoadPrefab(path)`  
 
 And you can just load it like:
 
-self.myasset = LoadTexture("mytexture.tex")
+`self.myasset = LoadTexture("mytexture.tex")`
