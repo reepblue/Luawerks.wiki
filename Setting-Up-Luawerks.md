@@ -2,6 +2,6 @@ Setting up your game with Luawerks is simple and easy! The workshop system shoul
 
 `./Scripts/Luawerks/**` : Luawerks source.
 
-`./Scripts/Main.lua' : A replacement of the stock Main.lua that starts Luawerks.
+`./Scripts/Main.lua` : A replacement of the stock Main.lua that starts Luawerks.
 
 `./Scripts/PrecacheList.txt` : A list of assets you wish to preload on startup.
