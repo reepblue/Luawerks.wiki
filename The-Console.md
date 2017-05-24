@@ -52,3 +52,16 @@ Luawerks comes with commands out of the box for adjusting settings. These can be
 
 `vsync (bool)` Toggles vsyncing. 
 
+Writing to the console
+Instead of using System:Print(), you can write to the console and log by using Msg() instead:
+
+`Msg("Hello World!")` 
+
+You can also print only if the app is in developer mode:
+
+`DevMsg("Hello Developer!")`
+
+And you can print errors and warnings:
+
+`ErrorMsg("I'm an Error!")`
+`WarnMsg("I'm a Warning!")`
