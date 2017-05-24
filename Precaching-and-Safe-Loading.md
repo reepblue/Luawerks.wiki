@@ -17,6 +17,6 @@ The functions are:
 `LoadSound(path) ` 
 `LoadPrefab(path)`  
 
-And you can just load it like:
+And you can use these functions like:
 
 `self.myasset = LoadTexture("mytexture.tex")`
