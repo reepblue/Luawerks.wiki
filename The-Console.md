@@ -50,6 +50,8 @@ Luawerks comes with commands out of the box for adjusting settings. These can be
 
 `set (string)` Force set a system property.
 
+`resume (void)` Resumes the app.
+
 `quit (void)` Quits the application
 
 `waterquality(number)` Changes the water quality.
