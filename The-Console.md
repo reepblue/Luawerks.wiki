@@ -52,7 +52,6 @@ Luawerks comes with commands out of the box for adjusting settings. These can be
 
 `vsync (bool)` Toggles vsyncing. 
 
-
 ## Writing to the console
 Instead of using System:Print(), you can write to the console and log by using Msg() instead:
 
@@ -66,3 +65,22 @@ And you can print errors and warnings:
 
 `ErrorMsg("I'm an Error!")`
 `WarnMsg("I'm a Warning!")`
+
+## Making your own console commands
+
+Making your own command functions is pretty straight forward.
+
+`function ConCommand_MyCommand()` 
+`Msg("This is my command!")` 
+`end` 
+`LSystem:RegisterConCommand("my_command",ConCommand_MyCommand)`
+
+You can also register commands within functions/classes:
+
+`LSystem:RegisterConCommand("player_kill", function()`
+`self:Kill()`
+`end)`
+
+## Conclusion
+The console is a powerful tool that allows you to access your code in real time. Don't forget you can also call the commands normally! 
+
