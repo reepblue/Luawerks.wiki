@@ -25,3 +25,6 @@ To ensure that all stock commands will work, for your player camera, replace you
 
 **To:** `self.camera = CreateCamera()`
  
+If you want to use a camera entity, make a script to set the camera to Luawerks by:
+`SetCamera(self.entity)`
+
