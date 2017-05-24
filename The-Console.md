@@ -52,7 +52,8 @@ Luawerks comes with commands out of the box for adjusting settings. These can be
 
 `vsync (bool)` Toggles vsyncing. 
 
-Writing to the console
+
+## Writing to the console
 Instead of using System:Print(), you can write to the console and log by using Msg() instead:
 
 `Msg("Hello World!")` 
