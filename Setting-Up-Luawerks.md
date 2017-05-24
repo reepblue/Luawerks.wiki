@@ -36,8 +36,7 @@ It may be of interest to take a look at the Main.lua script. The script contains
 ## Running your game
 If you were to run your game by the executable, you'll be introduced by a black screen and will not have access to the console! However, if you run the game from the editor, it'll run the current map you have open; and will have access to the console This is because a flag is ticked when launched from the editor. To have your game auto run a map, uncomment this:
 
-`-- Uncomment me if you want the game to still load the start map on run. 
---System:SetProperty("map","start")`
+`--System:SetProperty("map","start")`
 
 And replace _start_ with your map. Remember, no need to put in the directory or extension! 
 
