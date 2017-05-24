@@ -31,7 +31,15 @@ If you want to use a camera entity, make a script to set the camera to Luawerks 
 Failure to do this will not break your game or Luawerks, but will prevent commands like `fov` or `physics` from working!
 
 ## Main.lua
-It may be of interest to take a look at the Main.lua script. The script contains some globals of customisation without modifing the source. You can change the window title, loading background, loading icon, toggle Steamworks and Toggle analytics. 
+It may be of interest to take a look at the Main.lua script. The script contains some globals of customization without modifing the source. You can change the window title, loading background, loading icon, toggle Steamworks and Toggle analytics. 
+
+## Running your game
+If you were to run your game by the executable, you'll be introduced by a black screen and will not have access to the console! However, if you run the game from the editor, it'll run the current map you have open; and will have access to the console This is because a flag is ticked when launched from the editor. To have your game auto run a map, uncomment this:
+
+`-- Uncomment me if you want the game to still load the start map on run.`
+`--System:SetProperty("map","start")`
+
+And replace _start_ with your map. Remember, no need to put in the directory or extension! 
 
 # Conclusion
 With that set, you're game should be ready to rock! Keep in-mind that we just went over how to implement Luawerks to a new project. So if your game is mid development, your mileage might vary!
