@@ -12,4 +12,10 @@ Setting up your game with Luawerks is simple and easy! The workshop system shoul
 
 `./Sound/null.wav ` : A flat wave sound for the sound fall back.
 
-If any of these files are missing, Luawerks may not behave correctly. If you wish to relocate these the fall backs, edit `Scripts/Luawerks/Constants/AssetPaths.lua.`
+If any of these files are missing, Luawerks may not behave correctly. If you wish to relocate these the fall backs, edit `./Scripts/Luawerks/Constants/AssetPaths.lua.`
+
+# Pre-Cautions
+## Map Names
+Due to the how the command system works, maps **can not** have spaces in them or else they will not be able to load with the console input. Take this time to go over your Maps directory and use underscores or dashes to replace the spaces in the name.
+
+ 
