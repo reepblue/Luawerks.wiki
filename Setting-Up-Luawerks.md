@@ -28,4 +28,7 @@ To ensure that all stock commands will work, for your player camera, replace you
 If you want to use a camera entity, make a script to set the camera to Luawerks by:
 `SetCamera(self.entity)`
 
-Failure to do this will not break your game or Luawerks, but will prevent commands like fov or physics from working!
+Failure to do this will not break your game or Luawerks, but will prevent commands like `fov` or `physics` from working!
+
+## Main.lua
+It may be of interest to take a look at the Main.lua script. The script contains some globals of customisation without modifing the source. You can change the window title, loading background, loading icon, toggle Steamworks and Toggle analytics. 
