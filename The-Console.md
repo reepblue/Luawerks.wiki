@@ -4,3 +4,51 @@ The console is the main motive behind why Luawerks exists! This article is gonna
 The console will only open if:
 1. The game is launched from the editor.
 2. If the app is launched with -dev a shortcut, batch script or bash script.
+
+If none of those cases are set, you'll be locked out of the console. 
+
+It launch the console, press the tilde key (`) or slash (/) to open it. 
+
+## Default commands
+Luawerks comes with commands out of the box for adjusting settings. These can be entered in the textbox at the bottom.
+
+`allowfullscreenfromeditor (bool)` When enabled, Luawerks will no longer force windowed mode when launching from the editor.
+
+`center (bool)` Centers the window on the client's screen when true.
+
+`clear (void)` Clears the console.
+
+`forcenativeres (bool)` When disabled, the app will no longer auto adjust to the clients screen when fullscreen.
+
+`fov (number)` Changes the camera's fov. (Make sure you've set your camera!)
+
+`framecap (number)` Locks the framecap when vsync is disabled. (Default is 0)
+
+`fullscreen (bool)` Toggles fullscreen mode. 
+
+`help (void)` Lists all the concommands in the console.
+
+`lightquality (number)` Changes the light quality.
+
+`multisample (number)` Changes MSAA.
+
+`print (string)` Prints a string to the console.
+
+`terrainquality (number)` Changes the terrain quality.
+
+`tessellation (number)` Changes tessellation quality.
+
+`texturequality(number)` Changes texture quality. (Lower is better)
+
+`screenwidth (number)` Sets the window's width.
+
+`screenheight (number)` Sets the window's height.
+
+`set (string)` Force set a system property.
+
+`quit (void)` Quits the application
+
+`waterquality(number)` Changes the water quality.
+
+`vsync (bool)` Toggles vsyncing. 
+
