@@ -34,4 +34,4 @@ Failure to do this will not break your game or Luawerks, but will prevent comman
 It may be of interest to take a look at the Main.lua script. The script contains some globals of customisation without modifing the source. You can change the window title, loading background, loading icon, toggle Steamworks and Toggle analytics. 
 
 # Conclusion
-With that set, you're game should be ready to rock! Keep in-mind that we just went over how to implement Luawerks to a new project so if your game is mid development, your mileage might vary.
+With that set, you're game should be ready to rock! Keep in-mind that we just went over how to implement Luawerks to a new project. So if your game is mid development, your mileage might vary!
