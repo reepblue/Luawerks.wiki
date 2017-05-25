@@ -30,6 +30,12 @@ If you want to use a camera entity, make a script to set the camera to Luawerks 
 
 Failure to do this will not break your game or Luawerks, but will prevent commands like `fov` or `physics` from working!
 
+By default, garbage collection is paused when a map loads. This can cause a hang, than a crash after a warning message about a camera already existing. A simple fix is to be sure that the camera gets released with the entity by putting this in the `Release()` function.
+
+`self.camera:Release()`
+
+You'll still get the warning, but your game will continue to load the next map.
+
 ## Main.lua
 It may be of interest to take a look at the Main.lua script. The script contains some globals of customization without modifing the source. You can change the window title, loading background, loading icon, toggle Steamworks and Toggle analytics. 
 
