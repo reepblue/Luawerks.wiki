@@ -2,11 +2,11 @@ Welcome to the luawerks wiki! Here you'll find all the information about Luawerk
 
 These articles cover the potential uses of Luawerks. From the developer console to how to use the helpful functions! If you have any issues, or find anything incorrect, please use the bug tracker. 
 
-#About:
+# About:
 
 Luawerks is a Lua framework for video games developed on the Leadwerks Game Engine. It supplies developers with additonal functions, handles the game loop and allows them to debug their code with a developers console. With all that out of the way, you can focus on making your game fun!
 
-##Features:
+## Features:
 
 * The Window, Timing, World, are taken care of within the framework.
 
