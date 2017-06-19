@@ -15,7 +15,7 @@ Luawerks comes with commands out of the box for adjusting settings. These can be
 
 `antialias (number)` Changes MSAA.
 
-`anistotropicfilter" Set the Anistotropic Filter for textures.
+`anistotropicfilter` Set the Anistotropic Filter for textures.
 
 `center (bool)` Centers the window on the client's screen when true.
 
