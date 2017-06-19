@@ -22,14 +22,14 @@ It may be of interest to take a look at the Main.lua script. The script contains
 ## Running your game
 If you were to run your game by the executable, you'll be introduced by a stretched Leadwerks logo and a main menu. The console will not be accessible unless you are:
 * Running from the editor;
-* had set 'console' to 1;
+* had set `console` to 1;
 * or in debug mode.
  
-For fast access, the start map (The first map you want your players to play) is in a global value called 'startmap' located in the main script. The "NEW GAME" button uses that variable to load the map.
+For fast access, the start map (The first map you want your players to play) is in a global value called `startmap` located in the main script. The _NEW GAME_ button uses that variable to load the map.
 
 To have your game auto run a map, uncomment this line:
 
-`--LoadMap(startmap)`
+`--LoadMap(startmap)` 
 
 And replace _start_ with your map. Remember, no need to put in the directory or extension! 
 
