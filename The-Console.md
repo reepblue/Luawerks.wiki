@@ -57,7 +57,7 @@ Luawerks comes with commands out of the box for adjusting settings. These can be
 
 `screenheight (number)` Sets the window's height.
 
-`stats (number)' Displays Stats. (0-2)
+`stats (number)` Displays Stats. (0-2)
 
 `tessellation (number)` Changes tessellation quality.
 
