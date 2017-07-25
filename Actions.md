@@ -25,7 +25,7 @@ Open _Scripts/Luawerks/UI/Panels/OptionsMenu.lua_ to find the functionality of t
 * `Widget:Label("Jump:",20,y+c,200,16,panel)`
 * `buttontxt = System:GetProperty("key_jump","space")`
 * `self.panel.controls.jump = Widget:TextField(buttontxt,panel:GetClientSize().x-buttonX-indent,y,buttonX,buttonY,panel)`
-* `self.panel.controls.jump:SetScript("Scripts/Luawerks/UI/TextFieldControls.lua")`
+* `self.panel.controls.jump:SetScript(widgetscript)`
 
 And under `ApplyControls()` you'll see related code also:
 
