@@ -13,9 +13,15 @@ Creating a new action is simple. First you declare the function, in this case, w
 
 The first line checks the Action.suspend bool to make sure that nothing wants the player to have input. This is useful for menus, cut scenes or anytime you wish to freeze the player. 
 
-Next line, we make a local variable to link the saved command to the value. `GetKeyInt()` is a function near the top of the file that turns our values into number members so the engine knows what we want. 
+Next line, we make a local variable to link the saved command to the value. `GetKeyInt()` is a function near the top of the file that turns our values into number members so the engine knows what we want. We check every time in case the value changed.
 
 We then take that data, and use `window:KeyHit()` to return that value. If it is true, the player is has pressed the key or is pressing down, otherwise they're not. If you wanted movement or crouching, you'd use `window:KeyDown()` instead.
+
+## Hooking Up To The Player
+
+Simply put, instead of doing the usual `window:KeyHit()` or `window:KeyDown()` commands, you call your Action command in replacement. 
+
+For Example, `if window:KeyHit(Key.E) then self:Use() end` can turn into `if Action:Use() then self:Use() end`. It'll work exactly the same, only that the input key isn't hard-coded!
 
 ## Hooking Up To The Options Menu
 
