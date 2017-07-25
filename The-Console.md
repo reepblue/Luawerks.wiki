@@ -8,7 +8,7 @@ The console will only open if:
 
 If none of those cases are set, you'll be locked out of the console. 
 
-It launch the console, press the tilde key (`) to open it. If you don't have a tilde key, replace edit the `Action:ToggleConsole()` function.
+It launch the console, press the tilde key (~) to open it. If you don't have a tilde key, replace edit the `Action:ToggleConsole()` function.
 
 ## Default commands
 Luawerks comes with commands out of the box for adjusting settings. These can be entered in the textbox at the bottom.
@@ -98,6 +98,9 @@ You can also register commands within functions/classes:
 `LSystem:RegisterConCommand("player_kill", function()`
 `self:Kill()`
 `end)`
+
+## Paging Through The History
+You can access previous entered commands by now hitting the Up and Down arrows. _This was PageUp and PageDown in previous versions. _
 
 ## Conclusion
 The console is a powerful tool that allows you to access your code in real time. Don't forget you can also call the commands normally! 
