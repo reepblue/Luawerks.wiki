@@ -25,6 +25,3 @@ Luawerks is a Lua framework for video games developed on the Leadwerks Game Engi
 * A fully working menu to help you get started.
 
 * It's in Lua. Change it to fit your needs without recompiling!
-
-
-You can purchase Luawerks from the [Leadwerks Workshop Store](http://store.steampowered.com/itemstore/251810/detail/933409657/) for $9.99!
